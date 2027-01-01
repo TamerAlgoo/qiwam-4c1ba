@@ -1,5 +1,7 @@
 # قِوام | Qiwam
 
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/TamerAlgoo/qiwam)
+
 تطبيق رياضي (PWA) بالعربي والإنجليزي: خطة وجدول تمارين شخصي، محدد نسبة الدهون بالمجسمات (بدون ملامح)، حاسبات السعرات والماكروز والـ1RM، كالستنكس (شجرة مهارات) وكروس فت (WOD ومؤقتات)، تغذية بأكلات سعودية، ومدرب شخصي يجاوب أسئلة الرياضة والتغذية.
 
 ## النشر على Netlify (بالعربي)
